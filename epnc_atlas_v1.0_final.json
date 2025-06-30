@@ -1,10 +1,10 @@
 [
   {
     "entity_id": "prospera-zede-cc-01",
-    "entity_name": "Próspera ZEDE",
+    "entity_name": "Prospera ZEDE",
     "version": "1.1",
     "snapshot_date": "2025-06-17",
-    "assessed_by": "404Embassy",
+    "assessed_by": "EricMiki",
     "layer1_coordinates": {
       "modus_operandi_score": 0.4,
       "genesis_locus_score": 0.9,
@@ -37,7 +37,7 @@
     "entity_name": "Praxis Society",
     "version": "1.1",
     "snapshot_date": "2025-06-17",
-    "assessed_by": "404Embassy",
+    "assessed_by": "EricMiki",
     "layer1_coordinates": {
       "modus_operandi_score": 0.2,
       "genesis_locus_score": 0.7,
@@ -66,270 +66,33 @@
     "notes": "modus 0.2: vision-heavy branding with early charter drafts; genesis 0.7: top‑down founder blueprint; sov 4: explicit ambition for international recognition."
   },
   {
-    "entity_id": "network-union-cc-01",
-    "entity_name": "The Network Union (Afropolitan)",
-    "version": "1.1",
-    "snapshot_date": "2025-06-17",
-    "assessed_by": "404Embassy",
-    "layer1_coordinates": {
-      "modus_operandi_score": 0.1,
-      "genesis_locus_score": 0.6,
-      "sovereignty_level": 4
-    },
-    "layer2_profile": {
-      "identity": {
-        "primary": "Charter City",
-        "secondary": []
-      },
-      "primary_vectors": [
-        "NARRATE",
-        "CONVENE"
-      ],
-      "signal_markers": [
-        "pan-african",
-        "network-state",
-        "digital-passport"
-      ],
-      "scale": {
-        "community": "Micro",
-        "capital": "Seed",
-        "legal_status": "Unincorporated"
-      }
-    },
-    "notes": "modus 0.1: narrative-first community building; genesis 0.6: architected by core team; sov 4: stated goal to negotiate recognition."
+  "entity_id": "liberland-cc-01",
+  "entity_name": "Liberland",
+  "version": "1.1",
+  "snapshot_date": "2025-06-29",
+  "assessed_by": "EricMiki",
+  "layer1_coordinates": {
+    "modus_operandi_score": 0,
+    "genesis_locus_score": 0.5,
+    "sovereignty_level": 4
   },
-  {
-    "entity_id": "zuzalu-pop-h-01",
-    "entity_name": "Zuzalu Pop‑Up City",
-    "version": "1.1",
-    "snapshot_date": "2025-06-17",
-    "assessed_by": "404Embassy",
-    "layer1_coordinates": {
-      "modus_operandi_score": -0.4,
-      "genesis_locus_score": -0.6,
-      "sovereignty_level": 0
+  "layer2_profile": {
+    "identity": {
+      "primary": "Terra Nullis",
+      "secondary": []
     },
-    "layer2_profile": {
-      "identity": {
-        "primary": "Movement",
-        "secondary": []
-      },
-      "primary_vectors": [
-        "CONVENE",
-        "NARRATE"
-      ],
-      "signal_markers": [
-        "pop-up-city",
-        "crypto-biotech",
-        "temporary-community"
-      ],
-      "scale": {
-        "community": "Micro",
-        "capital": "Seed",
-        "legal_status": "Unincorporated"
-      }
-    },
-    "notes": "modus -0.4: heavy narrative and social experiments over protocol; genesis -0.6: emergent retreat organized organically; sov 0: purely virtual/temporary, no legal claims."
+    "primary_vectors": [
+      "NARRATE",
+      "COORDINATE"
+    ],
+    "signal_markers": [],
+    "scale": {
+      "community": "Micro",
+      "capital": "Minimal",
+      "legal_status": "Self-Declared"
+    }
   },
-  {
-    "entity_id": "logos-m-01",
-    "entity_name": "Logos",
-    "version": "1.1",
-    "snapshot_date": "2025-06-17",
-    "assessed_by": "404Embassy",
-    "layer1_coordinates": {
-      "modus_operandi_score": -0.5,
-      "genesis_locus_score": -0.7,
-      "sovereignty_level": 0
-    },
-    "layer2_profile": {
-      "identity": {
-        "primary": "Movement",
-        "secondary": []
-      },
-      "primary_vectors": [
-        "NARRATE",
-        "CONVENE"
-      ],
-      "signal_markers": [
-        "christian-acceleration",
-        "ideology-hub",
-        "media-content"
-      ],
-      "scale": {
-        "community": "Micro",
-        "capital": "N/A",
-        "legal_status": "Unincorporated"
-      }
-    },
-    "notes": "modus -0.5: ideology-driven think pieces; genesis -0.7: community formed organically online; sov 0: no legal structure."
-  },
-  {
-    "entity_id": "new-belarus-dn-01",
-    "entity_name": "New Belarus Digital Nation",
-    "version": "1.1",
-    "snapshot_date": "2025-06-17",
-    "assessed_by": "404Embassy",
-    "layer1_coordinates": {
-      "modus_operandi_score": -0.2,
-      "genesis_locus_score": -0.4,
-      "sovereignty_level": 1
-    },
-    "layer2_profile": {
-      "identity": {
-        "primary": "Diaspora",
-        "secondary": []
-      },
-      "primary_vectors": [
-        "NARRATE",
-        "CONVENE"
-      ],
-      "signal_markers": [
-        "opposition-government",
-        "digital-passport",
-        "diaspora-network"
-      ],
-      "scale": {
-        "community": "Meso",
-        "capital": "N/A",
-        "legal_status": "Ambiguous"
-      }
-    },
-    "notes": "modus -0.2: political narrative; genesis -0.4: emergent after protests; sov 1."
-  },
-  {
-    "entity_id": "liberland-dn-01",
-    "entity_name": "Liberland",
-    "version": "1.1",
-    "snapshot_date": "2025-06-17",
-    "assessed_by": "404Embassy",
-    "layer1_coordinates": {
-      "modus_operandi_score": -0.1,
-      "genesis_locus_score": 0.8,
-      "sovereignty_level": 4
-    },
-    "layer2_profile": {
-      "identity": {
-        "primary": "Diaspora",
-        "secondary": []
-      },
-      "primary_vectors": [
-        "NARRATE",
-        "CONVENE"
-      ],
-      "signal_markers": [
-        "micronation",
-        "passport-issuing",
-        "danube-territory"
-      ],
-      "scale": {
-        "community": "Macro",
-        "capital": "Seed",
-        "legal_status": "Sovereign"
-      }
-    },
-    "notes": "modus -0.1: heavy narrative independence; genesis 0.8: proclaimed by founder; sov 4."
-  },
-  {
-    "entity_id": "safetywing-plumia-h-01",
-    "entity_name": "SafetyWing Plumia",
-    "version": "1.1",
-    "snapshot_date": "2025-06-17",
-    "assessed_by": "404Embassy",
-    "layer1_coordinates": {
-      "modus_operandi_score": 0.0,
-      "genesis_locus_score": 0.5,
-      "sovereignty_level": 2
-    },
-    "layer2_profile": {
-      "identity": {
-        "primary": "For-Profit Corp",
-        "secondary": []
-      },
-      "primary_vectors": [
-        "BUILD",
-        "NARRATE"
-      ],
-      "signal_markers": [
-        "nomad-visa",
-        "digital-social-safety",
-        "network-country"
-      ],
-      "scale": {
-        "community": "Meso",
-        "capital": "Growth",
-        "legal_status": "For-Profit"
-      }
-    },
-    "notes": "modus 0.0 equal; genesis 0.5 company; sov 2 legal wrappers."
-  },
-  {
-    "entity_id": "zuzalu-montenegro-h-01",
-    "entity_name": "Zuzalu Montenegro",
-    "version": "1.1",
-    "snapshot_date": "2025-06-17",
-    "assessed_by": "404Embassy",
-    "layer1_coordinates": {
-      "modus_operandi_score": -0.3,
-      "genesis_locus_score": -0.4,
-      "sovereignty_level": 0
-    },
-    "layer2_profile": {
-      "identity": {
-        "primary": "Movement",
-        "secondary": []
-      },
-      "primary_vectors": [
-        "CONVENE",
-        "NARRATE"
-      ],
-      "signal_markers": [
-        "longevity-retreat",
-        "crypto-bio",
-        "temporary-zone"
-      ],
-      "scale": {
-        "community": "Micro",
-        "capital": "N/A",
-        "legal_status": "Unincorporated"
-      }
-    },
-    "notes": "modus -0.3 narrative; genesis -0.4 emergent; sov 0."
-  },
-  {
-    "entity_id": "404embassy-media-01",
-    "entity_name": "404Embassy",
-    "version": "1.1",
-    "snapshot_date": "2025-06-18",
-    "assessed_by": "404Embassy",
-    "layer1_coordinates": {
-      "modus_operandi_score": -0.7,
-      "genesis_locus_score": 0.8,
-      "sovereignty_level": 1
-    },
-    "layer2_profile": {
-      "identity": {
-        "primary": "Media Outlet",
-        "secondary": [
-          "Think Tank"
-        ]
-      },
-      "primary_vectors": [
-        "NARRATE",
-        "CONVENE"
-      ],
-      "signal_markers": [
-        "narrative-engine",
-        "research-driven",
-        "governance-mapping",
-        "epnc-protocol"
-      ],
-      "scale": {
-        "community": "Micro",
-        "capital": "Seed",
-        "legal_status": "Unincorporated"
-      }
-    },
-    "notes": "modus -0.7: Primarily a narrative and analytical engine (Substack, Atlas). Its main 'protocol' is the EPNC methodology itself, which is a form of narrative structuring. genesis 0.8: Highly architected by a single operator (Ray Svitla) with a clear editorial vision. sov 1: Aims to influence the discourse and development of network states (para-sovereign), but has no territorial or formal legal ambitions beyond a media entity."
+  "notes": "Liberland is a self-declared micronation located on disputed land between Croatia and Serbia, founded in 2015. Operated under a libertarian constitution with voluntary governance and minimal taxation, it promotes personal freedom and decentralized law. It issues digital citizenship and supports crypto-based transactions. Liberland appeals to anarcho-capitalists, sovereignty seekers, and digital pioneers."
   }
+
 ]

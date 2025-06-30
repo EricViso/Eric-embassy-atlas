@@ -1,0 +1,467 @@
+[
+  {
+    "entity_id": "prospera-zede-cc-01",
+    "entity_name": "Prospera",
+    "version": "1.1",
+    "snapshot_date": "2025-06-30",
+    "assessed_by": "EricMiki",
+    "layer1_coordinates": {
+      "modus_operandi_score": -0.5,
+      "genesis_locus_score": 0.5,
+      "sovereignty_level": 3
+    },
+    "layer2_profile": {
+      "identity": {
+        "primary": "SEZ",
+        "secondary": []
+      },
+      "primary_vectors": [
+        "AUGMENT"
+      ],
+      "secondary_vectors": [
+        "NARRATE"
+      ],
+      "signal_markers": [],
+      "scale": {
+        "community": "",
+        "capital": "",
+        "legal_status": ""
+      }
+    },
+    "notes": ""
+  },
+  {
+    "entity_id": "praxis-cc-01",
+    "entity_name": "Praxis",
+    "version": "1.1",
+    "snapshot_date": "2025-06-30",
+    "assessed_by": "EricMiki",
+    "layer1_coordinates": {
+      "modus_operandi_score": -1.0,
+      "genesis_locus_score": -0.1,
+      "sovereignty_level": 0
+    },
+    "layer2_profile": {
+      "identity": {
+        "primary": "Community",
+        "secondary": []
+      },
+      "primary_vectors": [
+        "NARRATE"
+      ],
+      "secondary_vectors": [
+        "CONVENE"
+      ],
+      "signal_markers": [],
+      "scale": {
+        "community": "",
+        "capital": "",
+        "legal_status": ""
+      }
+    },
+    "notes": ""
+  },
+  {
+    "entity_id": "liberland-cc-01",
+    "entity_name": "Liberland",
+    "version": "1.1",
+    "snapshot_date": "2025-06-30",
+    "assessed_by": "EricMiki",
+    "layer1_coordinates": {
+      "modus_operandi_score": 0.0,
+      "genesis_locus_score": 0.2,
+      "sovereignty_level": 3
+    },
+    "layer2_profile": {
+      "identity": {
+        "primary": "Diaspora",
+        "secondary": []
+      },
+      "primary_vectors": [
+        "CONVENE"
+      ],
+      "secondary_vectors": [
+        "BUILD"
+      ],
+      "signal_markers": [],
+      "scale": {
+        "community": "",
+        "capital": "",
+        "legal_status": ""
+      }
+    },
+    "notes": ""
+  },
+  {
+    "entity_id": "montelibero-cc-01",
+    "entity_name": "Montelibero",
+    "version": "1.1",
+    "snapshot_date": "2025-06-30",
+    "assessed_by": "EricMiki",
+    "layer1_coordinates": {
+      "modus_operandi_score": -0.2,
+      "genesis_locus_score": -0.8,
+      "sovereignty_level": 1
+    },
+    "layer2_profile": {
+      "identity": {
+        "primary": "Community",
+        "secondary": []
+      },
+      "primary_vectors": [
+        "AUGMENT"
+      ],
+      "secondary_vectors": [
+        "CONVENE"
+      ],
+      "signal_markers": [],
+      "scale": {
+        "community": "",
+        "capital": "",
+        "legal_status": ""
+      }
+    },
+    "notes": ""
+  },
+  {
+    "entity_id": "afropolitan-cc-01",
+    "entity_name": "Afropolitan",
+    "version": "1.1",
+    "snapshot_date": "2025-06-30",
+    "assessed_by": "EricMiki",
+    "layer1_coordinates": {
+      "modus_operandi_score": -0.4,
+      "genesis_locus_score": 0.8,
+      "sovereignty_level": 0
+    },
+    "layer2_profile": {
+      "identity": {
+        "primary": "Diaspora",
+        "secondary": []
+      },
+      "primary_vectors": [
+        "BUILD"
+      ],
+      "secondary_vectors": [
+        "NARRATE"
+      ],
+      "signal_markers": [],
+      "scale": {
+        "community": "",
+        "capital": "",
+        "legal_status": ""
+      }
+    },
+    "notes": ""
+  },
+  {
+    "entity_id": "oasa-cc-01",
+    "entity_name": "Oasa",
+    "version": "1.1",
+    "snapshot_date": "2025-06-30",
+    "assessed_by": "EricMiki",
+    "layer1_coordinates": {
+      "modus_operandi_score": 0.3,
+      "genesis_locus_score": -0.9,
+      "sovereignty_level": 2
+    },
+    "layer2_profile": {
+      "identity": {
+        "primary": "DAO",
+        "secondary": []
+      },
+      "primary_vectors": [
+        "BUILD"
+      ],
+      "secondary_vectors": [
+        "AUGMENT"
+      ],
+      "signal_markers": [],
+      "scale": {
+        "community": "",
+        "capital": "",
+        "legal_status": ""
+      }
+    },
+    "notes": ""
+  },
+  {
+    "entity_id": "Draper-Nation-cc-01",
+    "entity_name": "Draper Nation",
+    "version": "1.1",
+    "snapshot_date": "2025-06-30",
+    "assessed_by": "EricMiki",
+    "layer1_coordinates": {
+      "modus_operandi_score": -0.8,
+      "genesis_locus_score": 0.9,
+      "sovereignty_level": 0
+    },
+    "layer2_profile": {
+      "identity": {
+        "primary": "Community",
+        "secondary": []
+      },
+      "primary_vectors": [
+        "NARRATE"
+      ],
+      "secondary_vectors": [
+        "CONVENE"
+      ],
+      "signal_markers": [],
+      "scale": {
+        "community": "",
+        "capital": "",
+        "legal_status": ""
+      }
+    },
+    "notes": ""
+  },
+  {
+    "entity_id": "network-school-cc-01",
+    "entity_name": "Network School",
+    "version": "1.1",
+    "snapshot_date": "2025-06-30",
+    "assessed_by": "EricMiki",
+    "layer1_coordinates": {
+      "modus_operandi_score": 0.5,
+      "genesis_locus_score": 0.7,
+      "sovereignty_level": 2
+    },
+    "layer2_profile": {
+      "identity": {
+        "primary": "Startup",
+        "secondary": []
+      },
+      "primary_vectors": [
+        "AUGMENT"
+      ],
+      "secondary_vectors": [
+        "BUILD"
+      ],
+      "signal_markers": [],
+      "scale": {
+        "community": "",
+        "capital": "",
+        "legal_status": ""
+      }
+    },
+    "notes": ""
+  },
+  {
+    "entity_id": "satoshiisland-cc-01",
+    "entity_name": "Satoshi Island",
+    "version": "1.1",
+    "snapshot_date": "2025-06-30",
+    "assessed_by": "EricMiki",
+    "layer1_coordinates": {
+      "modus_operandi_score": 0.8,
+      "genesis_locus_score": 0.4,
+      "sovereignty_level": 2
+    },
+    "layer2_profile": {
+      "identity": {
+        "primary": "DAO",
+        "secondary": []
+      },
+      "primary_vectors": [
+        "BUILD"
+      ],
+      "secondary_vectors": [
+        "AUGMENT"
+      ],
+      "signal_markers": [],
+      "scale": {
+        "community": "",
+        "capital": "",
+        "legal_status": ""
+      }
+    },
+    "notes": ""
+  },
+  {
+    "entity_id": "sovs-cc-01",
+    "entity_name": "SOVS",
+    "version": "1.1",
+    "snapshot_date": "2025-06-30",
+    "assessed_by": "EricMiki",
+    "layer1_coordinates": {
+      "modus_operandi_score": -0.2,
+      "genesis_locus_score": -0.5,
+      "sovereignty_level": 0
+    },
+    "layer2_profile": {
+      "identity": {
+        "primary": "Protocol",
+        "secondary": []
+      },
+      "primary_vectors": [
+        "NARRATE"
+      ],
+      "secondary_vectors": [
+        "CONVENE"
+      ],
+      "signal_markers": [],
+      "scale": {
+        "community": "",
+        "capital": "",
+        "legal_status": ""
+      }
+    },
+    "notes": ""
+  },
+  {
+    "entity_id": "logos-cc-01",
+    "entity_name": "Logos",
+    "version": "1.1",
+    "snapshot_date": "2025-06-30",
+    "assessed_by": "EricMiki",
+    "layer1_coordinates": {
+      "modus_operandi_score": 1.0,
+      "genesis_locus_score": -0.8,
+      "sovereignty_level": 0
+    },
+    "layer2_profile": {
+      "identity": {
+        "primary": "Protocol",
+        "secondary": []
+      },
+      "primary_vectors": [
+        "BUILD"
+      ],
+      "secondary_vectors": [
+        "CONVENE"
+      ],
+      "signal_markers": [],
+      "scale": {
+        "community": "",
+        "capital": "",
+        "legal_status": ""
+      }
+    },
+    "notes": ""
+  },
+  {
+    "entity_id": "build-cities-cc-01",
+    "entity_name": "Build_",
+    "version": "1.1",
+    "snapshot_date": "2025-06-30",
+    "assessed_by": "EricMiki",
+    "layer1_coordinates": {
+      "modus_operandi_score": 0.5,
+      "genesis_locus_score": 0.5,
+      "sovereignty_level": 1
+    },
+    "layer2_profile": {
+      "identity": {
+        "primary": "DAO",
+        "secondary": []
+      },
+      "primary_vectors": [
+        "BUILD"
+      ],
+      "secondary_vectors": [
+        "AUGMENT"
+      ],
+      "signal_markers": [],
+      "scale": {
+        "community": "",
+        "capital": "",
+        "legal_status": ""
+      }
+    },
+    "notes": ""
+  },
+  {
+    "entity_id": "cryptocity-cc-01",
+    "entity_name": "Cryptocity",
+    "version": "1.1",
+    "snapshot_date": "2025-06-30",
+    "assessed_by": "EricMiki",
+    "layer1_coordinates": {
+      "modus_operandi_score": 0.6,
+      "genesis_locus_score": 0.9,
+      "sovereignty_level": 3
+    },
+    "layer2_profile": {
+      "identity": {
+        "primary": "SEZ",
+        "secondary": []
+      },
+      "primary_vectors": [
+        "BUILD"
+      ],
+      "secondary_vectors": [
+        "AUGMENT"
+      ],
+      "signal_markers": [],
+      "scale": {
+        "community": "",
+        "capital": "",
+        "legal_status": ""
+      }
+    },
+    "notes": ""
+  },
+  {
+    "entity_id": "Palau-cc-01",
+    "entity_name": "Palau",
+    "version": "1.1",
+    "snapshot_date": "2025-06-30",
+    "assessed_by": "EricMiki",
+    "layer1_coordinates": {
+      "modus_operandi_score": 1.0,
+      "genesis_locus_score": 1.0,
+      "sovereignty_level": 4
+    },
+    "layer2_profile": {
+      "identity": {
+        "primary": "State",
+        "secondary": []
+      },
+      "primary_vectors": [
+        "AUGMENT"
+      ],
+      "secondary_vectors": [
+        "CONVENE"
+      ],
+      "signal_markers": [],
+      "scale": {
+        "community": "",
+        "capital": "",
+        "legal_status": ""
+      }
+    },
+    "notes": ""
+  },
+  {
+    "entity_id": "plumia-cc-01",
+    "entity_name": "Plumia",
+    "version": "1.1",
+    "snapshot_date": "2025-06-30",
+    "assessed_by": "EricMiki",
+    "layer1_coordinates": {
+      "modus_operandi_score": 0.1,
+      "genesis_locus_score": 0.7,
+      "sovereignty_level": 1
+    },
+    "layer2_profile": {
+      "identity": {
+        "primary": "Startup",
+        "secondary": []
+      },
+      "primary_vectors": [
+        "CONVENE"
+      ],
+      "secondary_vectors": [
+        "BUILD"
+      ],
+      "signal_markers": [],
+      "scale": {
+        "community": "",
+        "capital": "",
+        "legal_status": ""
+      }
+    },
+    "notes": ""
+  }
+]
